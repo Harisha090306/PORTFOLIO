@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Harisha Jindal — Graphic Designer</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="css/animations.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&family=Cormorant+Garamond:ital,wght@1,700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-text">HJ</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">H<span>J</span></div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#projects">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Let's Connect</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#hero" class="mobile-link">Home</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#resume" class="mobile-link">Resume</a></li>
+      <li><a href="#projects" class="mobile-link">Work</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-blob blob1"></div>
+      <div class="hero-blob blob2"></div>
+      <div class="hero-blob blob3"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting reveal-up">Hi, I'm</p>
+      <h1 class="hero-name reveal-up">
+        Harisha<br/>
+        <span class="hero-name-italic">Jindal</span>
+      </h1>
+      <div class="hero-role reveal-up">
+        <span class="role-static">Creative in the Head &amp; </span>
+        <span class="role-typed" id="typed"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-bio reveal-up">
+        Designing experiences that speak before words do —<br/>
+        where bold visuals meet purposeful storytelling.
+      </p>
+      <div class="hero-btns reveal-up">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#about" class="btn btn-ghost">About Me</a>
+      </div>
+      <div class="hero-tags reveal-up">
+        <span>Event Branding</span>
+        <span>Visual Design</span>
+        <span>Design Kits</span>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal-left">
+          <div class="about-img-wrap">
+            <div class="about-img-bg"></div>
+            <div class="about-img-circle"></div>
+            <div class="about-img-waves">
+              <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+                <path d="M-20,80 Q60,120 40,180 Q20,240 80,280 Q140,320 100,380" stroke="rgba(232,82,122,0.25)" stroke-width="1.2" fill="none"/>
+                <path d="M-10,60 Q70,110 50,170 Q30,230 90,270 Q150,310 110,370" stroke="rgba(232,82,122,0.18)" stroke-width="1" fill="none"/>
+                <path d="M10,90 Q80,130 60,190 Q40,250 100,290 Q160,330 120,390" stroke="rgba(232,82,122,0.12)" stroke-width="0.8" fill="none"/>
+                <path d="M250,20 Q200,80 220,140 Q240,200 190,250 Q140,300 180,360" stroke="rgba(232,82,122,0.2)" stroke-width="1" fill="none"/>
+                <path d="M260,10 Q210,70 230,130 Q250,190 200,240 Q150,290 190,350" stroke="rgba(232,82,122,0.13)" stroke-width="0.8" fill="none"/>
+              </svg>
+            </div>
+            <div class="about-img-placeholder">
+              <img src="images/me.png" alt="Harisha Jindal" style="width:100%;height:100%;object-fit:cover;border-radius:20px;"/>
+            </div>
+            <div class="about-accent-ring"></div>
+            <div class="about-badge">
+              <i class="fa-solid fa-palette"></i>
+              <span>Creative Head @ JIIT</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <p class="section-label">About Me</p>
+          <h2 class="section-title">Designer by passion,<br/><em>Storyteller</em> by craft.</h2>
+          <p class="about-desc">
+            I'm Harisha Jindal — a graphic designer and creative head with a love for building visual identities that leave a mark. From large-scale event branding to intimate design kits, I craft each piece with intention and energy.
+          </p>
+          <p class="about-desc">
+            Currently leading design at JIIT, I've shaped the visual language of events like Kshitij, Ebullience, and Converge — turning themes into experiences through colour, motion, and composition.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">10+</span>
+              <span class="stat-label">Events Branded</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">50+</span>
+              <span class="stat-label">Design Assets</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">2+</span>
+              <span class="stat-label">Years Creating</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section class="resume-section section" id="resume">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-label">My Resume</p>
+        <h2 class="section-title">Experience & <em>RESUME</em></h2>
+      </div>
+
+      <div class="resume-grid"><center>
+
+          <a href="assets/resume.pdf" download class="btn btn-primary resume-download-btn">
+            <i class="fa-solid fa-download"></i> Download Resume
+          </a>
+
+        </center></div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-label">Featured Work</p>
+        <h2 class="section-title">Selected Projects</h2>
+      </div>
+      <div class="filter-tabs reveal-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="event">Event Branding</button>
+        <button class="filter-btn" data-filter="design-kit">Design Kits</button>
+        <button class="filter-btn" data-filter="digital">Digital Design</button>
+      </div>
+      <!-- Cards injected by projects.js -->
+      <div class="projects-grid" id="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-label">What I Work With</p>
+        <h2 class="section-title">Skills & Tools</h2>
+      </div>
+      <div class="skills-grid reveal-up">
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-brands fa-figma"></i></div>
+          <h4>Figma</h4>
+          <p>UI design, prototyping & design systems</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="95"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h4>Canva</h4>
+          <p>Rapid visuals, social media & presentations</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-swatchbook"></i></div>
+          <h4>Brand Identity</h4>
+          <p>Logo design, visual language & guidelines</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="88"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-calendar-star"></i></div>
+          <h4>Event Branding</h4>
+          <p>End-to-end event visual systems</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-layer-group"></i></div>
+          <h4>Typography</h4>
+          <p>Hierarchy, pairing & expressive type</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fa-solid fa-circle-half-stroke"></i></div>
+          <h4>Colour Theory</h4>
+          <p>Palette creation, mood & emotion</p>
+          <div class="skill-bar"><div class="skill-fill" data-w="78"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <p class="section-label">Get In Touch</p>
+          <h2 class="section-title">Let's build something<br/><em>meaningful</em> together.</h2>
+          <p class="contact-desc">Have a project, collab, or just want to say hi? My inbox is always open.</p>
+          <div class="contact-links">
+            <a href="mailto:harisha@email.com" class="contact-link">
+              <i class="fa-solid fa-envelope"></i> harishajindal06@email.com
+            </a>
+            <a href="https://linkedin.com/in/harishajindal" target="_blank" class="contact-link">
+              <i class="fa-brands fa-linkedin"></i> linkedin.com/in/harishajindal
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-right">
+          <div id="fs-success" style="display:none;background:rgba(74,222,128,0.1);border:1px solid rgba(74,222,128,0.3);border-radius:12px;padding:1rem 1.25rem;color:#4ade80;font-size:0.9rem;margin-bottom:1.25rem;align-items:center;gap:0.6rem;">
+            <i class="fa-solid fa-circle-check"></i> Message sent! I'll get back to you soon.
+          </div>
+          <div id="fs-error" style="display:none;background:rgba(248,113,113,0.1);border:1px solid rgba(248,113,113,0.3);border-radius:12px;padding:1rem 1.25rem;color:#f87171;font-size:0.9rem;margin-bottom:1.25rem;">
+            Something went wrong. Please email me directly.
+          </div>
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" name="name" placeholder="e.g. Rahul Sharma" required/>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" name="email" placeholder="rahul@email.com" required/>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea name="message" placeholder="Tell me about your project..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width" id="contact-submit">
+              Send Message <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-logo">H<span>J</span></p>
+        <p class="footer-copy">© 2025 Harisha Jindal. Designed with intention.</p>
+        <p class="footer-quote"><em>"Design is intelligence made visible."</em></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+
+  <!-- Contact Form -->
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const form      = e.target;
+      const btn       = document.getElementById('contact-submit');
+      const success   = document.getElementById('fs-success');
+      const error     = document.getElementById('fs-error');
+
+      success.style.display = 'none';
+      error.style.display   = 'none';
+      btn.disabled          = true;
+      btn.innerHTML         = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+
+      try {
+        const res = await fetch('https://formspree.io/f/xnjyekwg', {
+          method:  'POST',
+          headers: { 'Accept': 'application/json' },
+          body:    new FormData(form)
+        });
+        if (res.ok) {
+          success.style.display = 'flex';
+          form.reset();
+          setTimeout(() => success.style.display = 'none', 6000);
+        } else {
+          error.style.display = 'block';
+        }
+      } catch(err) {
+        error.style.display = 'block';
+      }
+
+      btn.disabled  = false;
+      btn.innerHTML = 'Send Message <i class="fa-solid fa-paper-plane"></i>';
+    });
+  </script>
+
+</body>
+</html>
